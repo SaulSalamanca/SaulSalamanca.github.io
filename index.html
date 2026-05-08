@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praga y Franz Kafka</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color:#0f172a;
+            color:white;
+        }
+
+        header{
+            height:100vh;
+            background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1541849546-216549ae216d?q=80&w=1974&auto=format&fit=crop');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        header h1{
+            font-size:65px;
+            margin-bottom:20px;
+            animation:fadeDown 1.5s ease;
+        }
+
+        header p{
+            font-size:22px;
+            max-width:800px;
+            animation:fadeUp 1.5s ease;
+        }
+
+        nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            background:#020617;
+            padding:15px;
+            z-index:1000;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 20px;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        section{
+            padding:80px 10%;
+        }
+
+        .titulo{
+            font-size:40px;
+            margin-bottom:40px;
+            text-align:center;
+            color:#38bdf8;
+        }
+
+        .contenedor{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .card{
+            background:#1e293b;
+            border-radius:20px;
+            overflow:hidden;
+            transition:0.4s;
+            box-shadow:0 0 15px rgba(0,0,0,0.5);
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:#7dd3fc;
+        }
+
+        .card p{
+            line-height:1.6;
+        }
+
+        .kafka{
+            background:#111827;
+            border-radius:20px;
+            padding:40px;
+            text-align:center;
+        }
+
+        .kafka img{
+            width:250px;
+            border-radius:20px;
+            margin-bottom:20px;
+        }
+
+        footer{
+            background:#020617;
+            text-align:center;
+            padding:25px;
+            margin-top:50px;
+        }
+
+        @keyframes fadeDown{
+            from{
+                opacity:0;
+                transform:translateY(-50px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        @keyframes fadeUp{
+            from{
+                opacity:0;
+                transform:translateY(50px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#lugares">Lugares</a>
+        <a href="#kafka">Franz Kafka</a>
+    </nav>
+
+    <header id="inicio">
+        <h1>Praga y Franz Kafka</h1>
+
+        <p>
+            Descubre la hermosa ciudad de Praga, lugar de nacimiento del famoso autor Franz Kafka,
+            escritor de "La Metamorfosis". Conoce sus museos, castillos y lugares más importantes.
+        </p>
+    </header>
+
+    <section id="lugares">
+
+        <h2 class="titulo">Lugares Turísticos de Praga</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?q=80&w=1974&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Puente de Carlos</h3>
+
+                    <p>
+                        Uno de los lugares más famosos de Praga. Este puente histórico conecta
+                        diferentes partes de la ciudad y ofrece vistas increíbles.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1592906209472-a36b1f3782ef?q=80&w=1974&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Castillo de Praga</h3>
+
+                    <p>
+                        El castillo más importante de República Checa y uno de los más grandes del mundo.
+                        Es un símbolo histórico y cultural.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?q=80&w=1974&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Reloj Astronómico</h3>
+
+                    <p>
+                        Un reloj medieval muy famoso ubicado en el centro histórico de Praga.
+                        Cada hora atrae a miles de turistas.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="kafka">
+
+        <h2 class="titulo">Sobre Franz Kafka</h2>
+
+        <div class="kafka">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Kafka1906_cropped.jpg">
+
+            <p>
+                Franz Kafka nació en Praga en 1883. Fue uno de los escritores más importantes
+                de la literatura moderna. Su obra más famosa es "La Metamorfosis", una historia
+                que habla sobre Gregor Samsa, un hombre que despierta convertido en un insecto.
+                Actualmente, en Praga existen museos y estatuas dedicadas a Kafka.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p></p>
+    </footer>
+
+</body>
+</html>
